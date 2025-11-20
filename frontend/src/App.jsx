@@ -5,6 +5,9 @@ import SignUpPage from "./pages/SignUpPage";
 import LoginPage from "./pages/LoginPage";
 import SettingsPage from "./pages/SettingsPage";
 import ProfilePage from "./pages/ProfilePage";
+import TextSummarizationPage from "./pages/TextSummarizationPage";
+import FileSummarizationPage from "./pages/FileSummarizationPage";
+import PastSummariesPage from "./pages/PastSummariesPage";
 
 import { Routes, Route, Navigate } from "react-router-dom";
 import { useAuthStore } from "./store/useAuthStore";
@@ -38,7 +41,19 @@ const App = () => {
       <Navbar />
 
       <Routes>
-        <Route path="/" element={authUser ? <HomePage /> : <Navigate to="/login" />} />
+        <Route path="/" element={authUser ? <TextSummarizationPage /> : <Navigate to="/login" />} />
+        <Route
+          path="/summarize/text"
+          element={authUser ? <TextSummarizationPage /> : <Navigate to="/login" />}
+        />
+        <Route
+          path="/summarize/file"
+          element={authUser ? <FileSummarizationPage /> : <Navigate to="/login" />}
+        />
+        <Route
+          path="/summaries"
+          element={authUser ? <PastSummariesPage /> : <Navigate to="/login" />}
+        />
         <Route path="/signup" element={!authUser ? <SignUpPage /> : <Navigate to="/" />} />
         <Route path="/login" element={!authUser ? <LoginPage /> : <Navigate to="/" />} />
         <Route path="/settings" element={<SettingsPage />} />

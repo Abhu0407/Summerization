@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import { useAuthStore } from "../store/useAuthStore";
 import { LogOut, MessageSquare, Settings, User } from "lucide-react";
 
@@ -17,8 +17,37 @@ const Navbar = () => {
               <div className="size-9 rounded-lg bg-primary/10 flex items-center justify-center">
                 <MessageSquare className="w-5 h-5 text-primary" />
               </div>
-              <h1 className="text-lg font-bold">Chatty</h1>
+              <h1 className="text-lg font-bold">EduAssist AI</h1>
             </Link>
+            {authUser && (
+              <nav className="flex items-center gap-3 text-sm">
+                <NavLink
+                  to="/summarize/text"
+                  className={({ isActive }) =>
+                    `btn btn-sm gap-2 transition-colors hover:underline ${isActive ? "font-semibold" : ""}`
+                  }
+                >
+                  Text
+                </NavLink>
+                <NavLink
+                  to="/summarize/file"
+                  className={({ isActive }) =>
+                    `btn btn-sm gap-2 transition-colors hover:underline ${isActive ? "font-semibold" : ""}`
+                  }
+                >
+                  File
+                </NavLink>
+                <NavLink
+                  to="/summaries"
+                  className={({ isActive }) =>
+                    `btn btn-sm gap-2 transition-colors hover:underline ${isActive ? "font-semibold" : ""
+                    }`
+                  }
+                >
+                  Past
+                </NavLink>
+              </nav>
+            )}
           </div>
 
           <div className="flex items-center gap-2">
