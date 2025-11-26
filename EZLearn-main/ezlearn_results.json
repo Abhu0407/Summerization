@@ -1,0 +1,35 @@
+{
+  "rouge": {
+    "rouge1": {
+      "precision": 0.3481646273637375,
+      "recall": 0.5191729323308271,
+      "fmeasure": 0.4165686274509804
+    },
+    "rouge2": {
+      "precision": 0.11666666666666665,
+      "recall": 0.17855750487329436,
+      "fmeasure": 0.14105787242433204
+    },
+    "rougeL": {
+      "precision": 0.3151649981460882,
+      "recall": 0.46996658312447787,
+      "fmeasure": 0.37709150326797386
+    },
+    "rougeLsum": {
+      "precision": 0.3151649981460882,
+      "recall": 0.46996658312447787,
+      "fmeasure": 0.37709150326797386
+    }
+  },
+  "bleu": 0.05330714922730614,
+  "candidates": [
+    "Machine learning is a subset of artificial intelligence. It involves training models on data to make predictions or decisions. Common types include supervised learning, unsupervised learning, and reinforcement learning.",
+    "Natural language processing (NLP) is a field of artificial intelligence that focuses on the interaction between computers and human language. It involves developing algorithms and models that can understand,",
+    "Deep learning is a subset of machine learning that uses neural networks with multiple layers to learn representations of data. These deep neural networks can automatically discover intricate structures in high"
+  ],
+  "references": [
+    "Machine learning is an AI subset using algorithms to improve performance through experience, including supervised, unsupervised, and reinforcement learning.",
+    "NLP is an AI field enabling computers to understand and generate human language, with applications in translation, sentiment analysis, and chatbots.",
+    "Deep learning uses multi-layer neural networks to learn data representations, achieving success in image recognition, speech recognition, and NLP."
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "rouge": {
+    "rouge1": {
+      "precision": 0.37587540120187446,
+      "recall": 0.6220505302904104,
+      "fmeasure": 0.46304046316693126
+    },
+    "rouge2": {
+      "precision": 0.1459792139450768,
+      "recall": 0.23856143856143858,
+      "fmeasure": 0.17882543901250567
+    },
+    "rougeL": {
+      "precision": 0.31441124875492416,
+      "recall": 0.5056660558609585,
+      "fmeasure": 0.3829558985100668
+    },
+    "rougeLsum": {
+      "precision": 0.31441124875492416,
+      "recall": 0.5056660558609585,
+      "fmeasure": 0.3829558985100668
+    }
+  },
+  "bleu": 0.0794886803676886,
+  "candidates": [
+    "Machine learning is a subset of artificial intelligence that focuses on algorithms and statistical models. It involves training models on data to make predictions or decisions without being explicitly programmed for each task. Common types include supervised learning and unsupervised learning.",
+    "Natural language processing (NLP) is a field of artificial intelligence that focuses on the interaction between computers and human language. Applications include machine translation, sentiment analysis, chatbots, text summarization, named entity recognition, and question answering systems.",
+    "Deep learning is a subset of machine learning that uses neural networks with multiple layers to learn representations of data. These deep neural networks can automatically discover intricate structures in high-dimensional data. Deep learning has achieved remarkable success in areas such as image recognition, speech",
+    "Transformers use self-attention to compute representations of input sequences. This architecture enables parallel processing of sequences and has become the foundation for models like BERT, GPT, T5.",
+    "Retrieval-Augmented Generation is a technique that combines information retrieval with generative language models. RAG systems first retrieve relevant documents or passages from a knowledge base using semantic search, then use this retrieved context along with the user's query to generate more informed and factual responses.",
+    "Computer vision is a field of artificial intelligence that trains computers to interpret and understand the visual world. Using digital images from cameras and videos and deep learning models, machines can accurately identify and classify objects. Key applications include facial recognition, medical image analysis, autonomous vehicles, augmented reality, and quality control in manufacturing",
+    "Reinforcement learning is a type of machine learning where an agent learns to make decisions by interacting with an environment. Unlike supervised learning, reinforcement learning doesn't require labeled training data. This approach has been successfully applied to game playing (like AlphaGo and chess engines), robotics, autonomous driving, recommendation systems, and resource management",
+    "Neural networks are computing systems inspired by biological neural networks that constitute animal brains. An artificial neural network is based on a collection of connected units called neurons, which process information by responding to external inputs and relaying information between each other.",
+    "Transfer learning is a machine learning technique where a model developed for one task is reused as the starting point for a model on a second task. This approach leverages knowledge gained from solving one problem and applies it to a different but related problem. In deep learning, transfer learning typically involves taking a pre-trained model and fine-tuning",
+    "Large language models (LLMs) are AI systems trained on vast amounts of text data to understand and generate human-like text. They can perform a wide range of tasks including text generation, translation, summarization, question answering, and code generation."
+  ],
+  "references": [
+    "Machine learning is an AI subset using algorithms to improve performance through experience, including supervised, unsupervised, and reinforcement learning, with deep learning using multi-layer neural networks.",
+    "NLP is an AI field enabling computers to understand and generate human language, with applications in translation, sentiment analysis, and chatbots, powered by transformer models like BERT and GPT.",
+    "Deep learning uses multi-layer neural networks to learn data representations, achieving success in image recognition, speech recognition, NLP, and autonomous vehicles through CNNs, RNNs, and transformers.",
+    "Transformers revolutionized NLP by using self-attention mechanisms instead of recurrent layers, enabling parallel processing and forming the basis for models like BERT and GPT.",
+    "RAG combines information retrieval with language models, retrieving relevant documents first and then generating responses based on that context to improve accuracy and reduce hallucinations.",
+    "Computer vision enables machines to interpret visual data using deep learning, with applications in facial recognition, medical imaging, and autonomous vehicles, primarily using CNNs and vision transformers.",
+    "Reinforcement learning trains agents to make decisions through environment interaction and reward signals, used in game playing, robotics, and autonomous systems without requiring labeled data.",
+    "Neural networks are computing systems inspired by biological brains, using interconnected neurons that process information and learn by adjusting connection weights through training.",
+    "Transfer learning reuses models trained on one task for related tasks, using pre-trained models fine-tuned on smaller datasets to reduce training time and improve performance.",
+    "LLMs are AI systems trained on massive text data that can generate human-like text and perform various NLP tasks, but face challenges with hallucinations, bias, and computational costs."
+  ]
+}

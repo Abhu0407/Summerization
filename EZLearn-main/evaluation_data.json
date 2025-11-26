@@ -1,0 +1,43 @@
+[
+  {
+    "text": "Machine learning is a subset of artificial intelligence that focuses on algorithms and statistical models that enable computer systems to improve their performance on a specific task through experience. It involves training models on data to make predictions or decisions without being explicitly programmed for each task. Common types include supervised learning, where models learn from labeled examples, unsupervised learning, which finds patterns in unlabeled data, and reinforcement learning, where agents learn through trial and error with rewards and penalties. Deep learning, a subset of machine learning, uses neural networks with multiple layers to automatically discover intricate structures in high-dimensional data.",
+    "summary": "Machine learning is an AI subset using algorithms to improve performance through experience, including supervised, unsupervised, and reinforcement learning, with deep learning using multi-layer neural networks."
+  },
+  {
+    "text": "Natural language processing (NLP) is a field of artificial intelligence that focuses on the interaction between computers and human language. It involves developing algorithms and models that can understand, interpret, and generate human language in a valuable way. Applications include machine translation, sentiment analysis, chatbots, text summarization, named entity recognition, and question answering systems. Modern NLP relies heavily on transformer architectures and pre-trained language models like BERT, GPT, and T5, which have revolutionized the field by achieving state-of-the-art results across various tasks.",
+    "summary": "NLP is an AI field enabling computers to understand and generate human language, with applications in translation, sentiment analysis, and chatbots, powered by transformer models like BERT and GPT."
+  },
+  {
+    "text": "Deep learning is a subset of machine learning that uses neural networks with multiple layers to learn representations of data. These deep neural networks can automatically discover intricate structures in high-dimensional data. Deep learning has achieved remarkable success in areas such as image recognition, speech recognition, natural language processing, and autonomous vehicles. Convolutional neural networks excel at image processing, while recurrent neural networks and transformers are particularly effective for sequential data and language tasks.",
+    "summary": "Deep learning uses multi-layer neural networks to learn data representations, achieving success in image recognition, speech recognition, NLP, and autonomous vehicles through CNNs, RNNs, and transformers."
+  },
+  {
+    "text": "The transformer architecture, introduced in the paper 'Attention Is All You Need', revolutionized natural language processing by relying entirely on attention mechanisms instead of recurrent or convolutional layers. Transformers use self-attention to compute representations of input sequences, allowing the model to weigh the importance of different parts of the input when processing each element. This architecture enables parallel processing of sequences and has become the foundation for models like BERT, GPT, T5, and many others that have achieved state-of-the-art performance across various NLP tasks.",
+    "summary": "Transformers revolutionized NLP by using self-attention mechanisms instead of recurrent layers, enabling parallel processing and forming the basis for models like BERT and GPT."
+  },
+  {
+    "text": "Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with generative language models to improve the accuracy and relevance of generated text. RAG systems first retrieve relevant documents or passages from a knowledge base using semantic search, then use this retrieved context along with the user's query to generate more informed and factual responses. This approach helps reduce hallucinations in language models by grounding generation in retrieved evidence, making it particularly useful for question-answering systems, chatbots, and knowledge-intensive applications.",
+    "summary": "RAG combines information retrieval with language models, retrieving relevant documents first and then generating responses based on that context to improve accuracy and reduce hallucinations."
+  },
+  {
+    "text": "Computer vision is a field of artificial intelligence that trains computers to interpret and understand the visual world. Using digital images from cameras and videos and deep learning models, machines can accurately identify and classify objects, and then react to what they see. Key applications include facial recognition, medical image analysis, autonomous vehicles, augmented reality, and quality control in manufacturing. Convolutional neural networks (CNNs) are the primary architecture used in computer vision tasks, with recent advances including vision transformers that apply transformer architectures to image data.",
+    "summary": "Computer vision enables machines to interpret visual data using deep learning, with applications in facial recognition, medical imaging, and autonomous vehicles, primarily using CNNs and vision transformers."
+  },
+  {
+    "text": "Reinforcement learning is a type of machine learning where an agent learns to make decisions by interacting with an environment. The agent receives rewards or penalties based on its actions and learns to maximize cumulative rewards over time. Unlike supervised learning, reinforcement learning doesn't require labeled training data; instead, it learns through trial and error. This approach has been successfully applied to game playing (like AlphaGo and chess engines), robotics, autonomous driving, recommendation systems, and resource management. Key algorithms include Q-learning, policy gradients, and actor-critic methods.",
+    "summary": "Reinforcement learning trains agents to make decisions through environment interaction and reward signals, used in game playing, robotics, and autonomous systems without requiring labeled data."
+  },
+  {
+    "text": "Neural networks are computing systems inspired by biological neural networks that constitute animal brains. An artificial neural network is based on a collection of connected units called neurons, which process information by responding to external inputs and relaying information between each other. Each connection can transmit a signal to other neurons, and the receiving neuron processes the signal and then signals downstream neurons. Neural networks learn by adjusting the weights of connections between neurons through training on data. They are the foundation of deep learning and have enabled breakthroughs in image recognition, natural language processing, and many other domains.",
+    "summary": "Neural networks are computing systems inspired by biological brains, using interconnected neurons that process information and learn by adjusting connection weights through training."
+  },
+  {
+    "text": "Transfer learning is a machine learning technique where a model developed for one task is reused as the starting point for a model on a second task. This approach leverages knowledge gained from solving one problem and applies it to a different but related problem. In deep learning, transfer learning typically involves taking a pre-trained model (often trained on large datasets like ImageNet for vision or large text corpora for NLP) and fine-tuning it on a smaller, task-specific dataset. This method significantly reduces training time and data requirements while often achieving better performance than training from scratch.",
+    "summary": "Transfer learning reuses models trained on one task for related tasks, using pre-trained models fine-tuned on smaller datasets to reduce training time and improve performance."
+  },
+  {
+    "text": "Large language models (LLMs) are AI systems trained on vast amounts of text data to understand and generate human-like text. These models, such as GPT-3, GPT-4, Claude, and LLaMA, use transformer architectures and can perform a wide range of tasks including text generation, translation, summarization, question answering, and code generation. They demonstrate emergent abilities like few-shot learning, where they can perform new tasks with minimal examples. However, they also face challenges including hallucinations, bias, high computational costs, and the need for careful prompt engineering to achieve desired outputs.",
+    "summary": "LLMs are AI systems trained on massive text data that can generate human-like text and perform various NLP tasks, but face challenges with hallucinations, bias, and computational costs."
+  }
+]
+

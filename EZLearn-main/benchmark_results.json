@@ -1,0 +1,192 @@
+{
+  "benchmark_results": {
+    "ezlearn": {
+      "metrics": {
+        "rouge": {
+          "rouge1": {
+            "precision": 0.37587540120187446,
+            "recall": 0.6220505302904104,
+            "fmeasure": 0.46304046316693126
+          },
+          "rouge2": {
+            "precision": 0.1459792139450768,
+            "recall": 0.23856143856143858,
+            "fmeasure": 0.17882543901250567
+          },
+          "rougeL": {
+            "precision": 0.31441124875492416,
+            "recall": 0.5056660558609585,
+            "fmeasure": 0.3829558985100668
+          },
+          "rougeLsum": {
+            "precision": 0.31441124875492416,
+            "recall": 0.5056660558609585,
+            "fmeasure": 0.3829558985100668
+          }
+        },
+        "bleu": 0.0794886803676886
+      },
+      "candidates": [
+        "Machine learning is a subset of artificial intelligence that focuses on algorithms and statistical models. It involves training models on data to make predictions or decisions without being explicitly programmed for each task. Common types include supervised learning and unsupervised learning.",
+        "Natural language processing (NLP) is a field of artificial intelligence that focuses on the interaction between computers and human language. Applications include machine translation, sentiment analysis, chatbots, text summarization, named entity recognition, and question answering systems.",
+        "Deep learning is a subset of machine learning that uses neural networks with multiple layers to learn representations of data. These deep neural networks can automatically discover intricate structures in high-dimensional data. Deep learning has achieved remarkable success in areas such as image recognition, speech",
+        "Transformers use self-attention to compute representations of input sequences. This architecture enables parallel processing of sequences and has become the foundation for models like BERT, GPT, T5.",
+        "Retrieval-Augmented Generation is a technique that combines information retrieval with generative language models. RAG systems first retrieve relevant documents or passages from a knowledge base using semantic search, then use this retrieved context along with the user's query to generate more informed and factual responses.",
+        "Computer vision is a field of artificial intelligence that trains computers to interpret and understand the visual world. Using digital images from cameras and videos and deep learning models, machines can accurately identify and classify objects. Key applications include facial recognition, medical image analysis, autonomous vehicles, augmented reality, and quality control in manufacturing",
+        "Reinforcement learning is a type of machine learning where an agent learns to make decisions by interacting with an environment. Unlike supervised learning, reinforcement learning doesn't require labeled training data. This approach has been successfully applied to game playing (like AlphaGo and chess engines), robotics, autonomous driving, recommendation systems, and resource management",
+        "Neural networks are computing systems inspired by biological neural networks that constitute animal brains. An artificial neural network is based on a collection of connected units called neurons, which process information by responding to external inputs and relaying information between each other.",
+        "Transfer learning is a machine learning technique where a model developed for one task is reused as the starting point for a model on a second task. This approach leverages knowledge gained from solving one problem and applies it to a different but related problem. In deep learning, transfer learning typically involves taking a pre-trained model and fine-tuning",
+        "Large language models (LLMs) are AI systems trained on vast amounts of text data to understand and generate human-like text. They can perform a wide range of tasks including text generation, translation, summarization, question answering, and code generation."
+      ]
+    },
+    "bart": {
+      "metrics": {
+        "rouge": {
+          "rouge1": {
+            "precision": 0.3150572511775524,
+            "recall": 0.7088147037592315,
+            "fmeasure": 0.4350144530919711
+          },
+          "rouge2": {
+            "precision": 0.12103868024298223,
+            "recall": 0.2794955044955045,
+            "fmeasure": 0.16844868556890102
+          },
+          "rougeL": {
+            "precision": 0.2566944237754867,
+            "recall": 0.5738299739019379,
+            "fmeasure": 0.353699601324119
+          },
+          "rougeLsum": {
+            "precision": 0.2566944237754867,
+            "recall": 0.5738299739019379,
+            "fmeasure": 0.353699601324119
+          }
+        },
+        "bleu": 0.08420850505879532
+      },
+      "candidates": [
+        "Machine learning is a subset of artificial intelligence that focuses on algorithms and statistical models. It involves training models on data to make predictions or decisions without being explicitly programmed for each task. Common types include supervised learning, where models learn from labeled examples, unsupervised learning, which finds patterns in unlabeled data, and reinforcement learning.",
+        "Natural language processing (NLP) is a field of artificial intelligence that focuses on the interaction between computers and human language. Applications include machine translation, sentiment analysis, chatbots, text summarization, named entity recognition, and question answering systems. Modern NLP relies heavily on transformer architectures and pre-trained language models like BERT, GPT, and T5.",
+        "Deep learning is a subset of machine learning that uses neural networks with multiple layers to learn representations of data. Convolutional neural networks excel at image processing, while recurrent neural networks and transformers are particularly effective for sequential data and language tasks. Deep learning has achieved remarkable success in areas such as image recognition, speech recognition, natural language processing, and autonomous vehicles.",
+        "Transformers use self-attention to compute representations of input sequences. This allows the model to weigh the importance of different parts of the input when processing each element. This architecture has become the foundation for models like BERT, GPT, T5, and many others that have achieved state-of-the-art performance across NLP tasks.",
+        "Retrieval-Augmented Generation is a technique that combines information retrieval with generative language models. RAG systems first retrieve relevant documents or passages from a knowledge base using semantic search, then use this retrieved context along with the user's query to generate more informed and factual responses. This approach helps reduce hallucinations in language models by grounding generation in retrieved evidence.",
+        "Computer vision is a field of artificial intelligence that trains computers to interpret and understand the visual world. Using digital images from cameras and videos and deep learning models, machines can accurately identify and classify objects. Key applications include facial recognition, medical image analysis, autonomous vehicles, augmented reality, and quality control in manufacturing.",
+        "Reinforcement learning is a type of machine learning where an agent learns to make decisions by interacting with an environment. Unlike supervised learning, reinforcement learning doesn't require labeled training data. This approach has been successfully applied to game playing, robotics, autonomous driving, recommendation systems, and resource management. Key algorithms include Q-learning, policy gradients, and actor-critic methods.",
+        "Neural networks are computing systems inspired by biological neural networks that constitute animal brains. An artificial neural network is based on a collection of connected units called neurons, which process information by responding to external inputs and relaying information between each other. They are the foundation of deep learning and have enabled breakthroughs in image recognition, natural language processing, and many other domains.",
+        "Transfer learning is a machine learning technique where a model developed for one task is reused as the starting point for a model on a second task. This approach leverages knowledge gained from solving one problem and applies it to a different but related problem. In deep learning, transfer learning typically involves taking a pre-trained model and fine-tuning it on a smaller, task-specific dataset.",
+        "Large language models (LLMs) are AI systems trained on vast amounts of text data to understand and generate human-like text. These models use transformer architectures and can perform a wide range of tasks including text generation, translation, summarization, question answering, and code generation. However, they also face challenges including hallucinations, bias, high computational costs, and the need for careful prompt engineering to achieve desired outputs."
+      ]
+    },
+    "t5": {
+      "metrics": {
+        "rouge": {
+          "rouge1": {
+            "precision": 0.3457277458720657,
+            "recall": 0.5892156144150147,
+            "fmeasure": 0.43381677682682473
+          },
+          "rouge2": {
+            "precision": 0.1281890931890932,
+            "recall": 0.22278138528138527,
+            "fmeasure": 0.16207891888528306
+          },
+          "rougeL": {
+            "precision": 0.2871156651983239,
+            "recall": 0.4904454439446943,
+            "fmeasure": 0.3605610496354253
+          },
+          "rougeLsum": {
+            "precision": 0.2871156651983239,
+            "recall": 0.4904454439446943,
+            "fmeasure": 0.3605610496354253
+          }
+        },
+        "bleu": 0.07129749946790453
+      },
+      "candidates": [
+        "machine learning is a subset of artificial intelligence. it focuses on algorithms and statistical models that enable computer systems to improve their performance on a specific task. it involves training models on data to make predictions or decisions without being explicitly programmed for each task. common types include supervised learning, unsupervised learning and reinforcement learning.",
+        "natural language processing (NLP) is a field of artificial intelligence. it relies heavily on transformer architectures and pre-trained language models. applications include machine translation, sentiment analysis, chatbots, text summarization, named entity recognition, and question answering systems.",
+        "deep learning has achieved remarkable success in areas such as image recognition, speech recognition, and autonomous vehicles. convolutional neural networks excel at image processing, while recurrent neural networks and transformers are particularly effective for sequential data and language tasks. recurrent neural networks and transformers are particularly effective for sequential data and language tasks.",
+        "transformer architecture revolutionized natural language processing. it relies entirely on attention mechanisms instead of recurrent or convolutional layers. it has become the foundation for models like BERT, GPT, T5, and many others that have achieved state-of-the-art performance across various tasks.",
+        "Retrieval-Augmented Generation (RAG) is a technique that combines information retrieval with generative language models to improve the accuracy and relevance of generated text. this approach helps reduce hallucinations in language models by grounding generation in retrieved evidence.",
+        "computer vision is a field of artificial intelligence that trains computers to interpret and understand the visual world. key applications include facial recognition, medical image analysis, autonomous vehicles, augmented reality. convolutional neural networks (CNNs) are the primary architecture used in computer vision tasks.",
+        "reinforcement learning is a type of machine learning where an agent learns to make decisions by interacting with an environment. the agent receives rewards or penalties based on its actions and learns to maximize cumulative rewards over time. key algorithms include Q-learning, policy gradients, and actor-critic methods.",
+        "artificial neural networks are based on biological neural networks that constitute animal brains. each connection can transmit a signal to other neurons, and the receiving neuron processes the signal. they are the foundation of deep learning and have enabled breakthroughs in image recognition, natural language processing.",
+        "transfer learning is a machine learning technique where a model developed for one task is reused as the starting point for a model on a second task. in deep learning, transfer learning typically involves taking a pre-trained model and fine-tuning it on a smaller, task-specific dataset.",
+        "large language models (LLMs) are AI systems trained on vast amounts of text data. they can perform tasks including text generation, translation, summarization, question answering, and code generation. they also face challenges including hallucinations, bias, high computational costs, and the need for careful prompt engineering."
+      ]
+    },
+    "pegasus": {
+      "metrics": {
+        "rouge": {
+          "rouge1": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "fmeasure": 0.0
+          },
+          "rouge2": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "fmeasure": 0.0
+          },
+          "rougeL": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "fmeasure": 0.0
+          },
+          "rougeLsum": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "fmeasure": 0.0
+          }
+        },
+        "bleu": 0.0
+      },
+      "candidates": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    }
+  },
+  "comparison": {
+    "models": {
+      "ezlearn": {
+        "rouge1_f": 0.46304046316693126,
+        "rouge2_f": 0.17882543901250567,
+        "rougeL_f": 0.3829558985100668,
+        "bleu": 0.0794886803676886
+      },
+      "bart": {
+        "rouge1_f": 0.4350144530919711,
+        "rouge2_f": 0.16844868556890102,
+        "rougeL_f": 0.353699601324119,
+        "bleu": 0.08420850505879532
+      },
+      "t5": {
+        "rouge1_f": 0.43381677682682473,
+        "rouge2_f": 0.16207891888528306,
+        "rougeL_f": 0.3605610496354253,
+        "bleu": 0.07129749946790453
+      },
+      "pegasus": {
+        "rouge1_f": 0.0,
+        "rouge2_f": 0.0,
+        "rougeL_f": 0.0,
+        "bleu": 0.0
+      }
+    },
+    "best_rouge1_f": "ezlearn",
+    "best_rouge2_f": "ezlearn",
+    "best_rougeL_f": "ezlearn",
+    "best_bleu": "bart"
+  }
+}
